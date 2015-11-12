@@ -1,6 +1,6 @@
 Logstash (in conjunction with Elastic Search and Kibana) can be used to visualize the log data.
 
-![Kibana Example](http://i.imgur.com/ZziXAIx.png)
+![Kibana Example](https://i.imgur.com/Zr7Mx2W.png)
 
 And example filter might look like
 
